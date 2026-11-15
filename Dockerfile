@@ -1,6 +1,6 @@
 FROM debian:trixie-slim
 
-ARG FIREBASE_VERSION=15.35.0
+ARG FIREBASE_VERSION=15.36.0
 
 VOLUME ["/app"]
 
